@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Q491AOTYLTw=",
+  "success": true,
+  "projectFilePath": "C:\\Gs\\Games\\Celeste\\Celeste - SteamGG.NET\\Celeste - SteamGG.NET\\Mods\\CelesteMultiplayer\\CelesteMultiplayer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\User\\AppData\\Local\\Temp\\cursor-sandbox-cache\\617b33d9c2132d5061da57c06ecc204e\\nuget\\microsoft.netcore.app.ref\\8.0.27\\microsoft.netcore.app.ref.8.0.27.nupkg.sha512",
+    "C:\\Users\\User\\AppData\\Local\\Temp\\cursor-sandbox-cache\\617b33d9c2132d5061da57c06ecc204e\\nuget\\microsoft.windowsdesktop.app.ref\\8.0.27\\microsoft.windowsdesktop.app.ref.8.0.27.nupkg.sha512",
+    "C:\\Users\\User\\AppData\\Local\\Temp\\cursor-sandbox-cache\\617b33d9c2132d5061da57c06ecc204e\\nuget\\microsoft.aspnetcore.app.ref\\8.0.27\\microsoft.aspnetcore.app.ref.8.0.27.nupkg.sha512"
+  ],
+  "logs": []
+}
